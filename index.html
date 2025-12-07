@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart - Online Grocery Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <span><i class="fas fa-map-marker-alt"></i> Delivery in 30 minutes</span>
+                    <div class="header-top-links">
+                        <a href="#"><i class="fas fa-phone"></i> 1-800-GROCERY</a>
+                        <a href="#"><i class="fas fa-question-circle"></i> Help</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span>FreshCart</span>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                        <li><a href="#" class="nav-link" data-page="categories">Categories</a></li>
+                        <li><a href="#" class="nav-link" data-page="store">Store</a></li>
+                        <li><a href="#" class="nav-link" data-page="cart">Cart</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <div class="search-container">
+                        <div class="search-bar">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="search-input" placeholder="Search products...">
+                            <button id="voice-search-btn" class="voice-btn" title="Voice Search">
+                                <i class="fas fa-microphone"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="cart-icon">
+                        <a href="#" id="cart-link" data-page="cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span id="cart-count">0</span>
+                        </a>
+                    </div>
+                    
+                    <div class="user-actions">
+                        <button class="btn btn-small" id="login-btn">Login</button>
+                        <button class="btn btn-small btn-primary" id="signup-btn">Sign Up</button>
+                    </div>
+                    
+                    <button class="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <section id="home-page" class="page active">
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h1>Fresh Groceries Delivered to Your Door</h1>
+                        <p>Get fresh produce, pantry staples, and more delivered in as little as 30 minutes</p>
+                        <button class="btn btn-primary btn-large">Shop Now</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features">
+                <div class="container">
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-bolt"></i>
+                            <h3>Fast Delivery</h3>
+                            <p>Delivery in 30 minutes or less</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-leaf"></i>
+                            <h3>Fresh Products</h3>
+                            <p>100% fresh and quality checked</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h3>Safe Packaging</h3>
+                            <p>Hygienic and secure packaging</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-tags"></i>
+                            <h3>Best Prices</h3>
+                            <p>Guaranteed best prices everyday</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="top-categories">
+                <div class="container">
+                    <h2 class="section-title">Shop by Category</h2>
+                    <div class="categories-grid" id="home-categories">
+                        <!-- Categories will be loaded via JavaScript -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="special-offers">
+                <div class="container">
+                    <h2 class="section-title">Special Offers</h2>
+                    <div class="offers-slider">
+                        <div class="offer-card">
+                            <div class="offer-badge">30% OFF</div>
+                            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Fresh Fruits">
+                            <div class="offer-content">
+                                <h3>Fresh Fruits</h3>
+                                <p>Get 30% off on all seasonal fruits</p>
+                            </div>
+                        </div>
+                        <div class="offer-card">
+                            <div class="offer-badge">BUY 1 GET 1</div>
+                            <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dairy Products">
+                            <div class="offer-content">
+                                <h3>Dairy Products</h3>
+                                <p>Buy 1 get 1 free on selected items</p>
+                            </div>
+                        </div>
+                        <div class="offer-card">
+                            <div class="offer-badge">FREE DELIVERY</div>
+                            <img src="https://images.unsplash.com/photo-1603561596112-0a132b757442?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Organic Vegetables">
+                            <div class="offer-content">
+                                <h3>Organic Vegetables</h3>
+                                <p>Free delivery on orders above $50</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Page -->
+        <section id="categories-page" class="page">
+            <div class="container">
+                <h1 class="page-title">All Categories</h1>
+                <div class="categories-container" id="categories-list">
+                    <!-- Categories will be loaded via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Store Page -->
+        <section id="store-page" class="page">
+            <div class="container">
+                <div class="store-header">
+                    <h1 class="page-title">Products</h1>
+                    <div class="store-filters">
+                        <div class="filter-group">
+                            <label for="category-filter">Filter by Category:</label>
+                            <select id="category-filter">
+                                <option value="all">All Categories</option>
+                                <!-- Options will be loaded via JavaScript -->
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="sort-filter">Sort by:</label>
+                            <select id="sort-filter">
+                                <option value="default">Default</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="name">Name A-Z</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="products-container">
+                    <div class="products-grid" id="products-list">
+                        <!-- Products will be loaded via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Page -->
+        <section id="cart-page" class="page">
+            <div class="container">
+                <h1 class="page-title">Your Shopping Cart</h1>
+                
+                <div class="cart-container">
+                    <div class="cart-items" id="cart-items-container">
+                        <!-- Cart items will be loaded via JavaScript -->
+                        <div class="empty-cart" id="empty-cart-message">
+                            <i class="fas fa-shopping-cart"></i>
+                            <h3>Your cart is empty</h3>
+                            <p>Add some products to your cart to see them here</p>
+                            <button class="btn btn-primary" id="shop-now-btn">Shop Now</button>
+                        </div>
+                    </div>
+                    
+                    <div class="cart-summary">
+                        <h3>Order Summary</h3>
+                        <div class="summary-details">
+                            <div class="summary-row">
+                                <span>Subtotal</span>
+                                <span id="subtotal">$0.00</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Delivery Fee</span>
+                                <span id="delivery-fee">$2.99</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>Total</span>
+                                <span id="total-price">$2.99</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-large" id="checkout-btn">Proceed to Checkout</button>
+                        <p class="secure-checkout">
+                            <i class="fas fa-lock"></i> Secure checkout
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-shopping-basket"></i>
+                        <span>FreshCart</span>
+                    </div>
+                    <p>Fresh groceries delivered to your doorstep in minutes. Quality guaranteed.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="#" data-page="categories">Categories</a></li>
+                        <li><a href="#" data-page="store">Store</a></li>
+                        <li><a href="#" data-page="cart">Cart</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Delivery Information</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Grocery Street, City, State 12345</li>
+                        <li><i class="fas fa-phone"></i> 1-800-GROCERY</li>
+                        <li><i class="fas fa-envelope"></i> support@freshcart.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 FreshCart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Voice Search Modal -->
+    <div class="modal" id="voice-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Voice Search</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="voice-instruction">
+                    <div class="voice-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <p id="voice-status">Click the microphone and say a product name...</p>
+                    <div class="voice-result" id="voice-result"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Login to FreshCart</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Login</button>
+                </form>
+                <p class="form-footer">Don't have an account? <a href="#" id="show-signup">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signup-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Create Account</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="signup-form">
+                    <div class="form-group">
+                        <label for="signup-name">Full Name</label>
+                        <input type="text" id="signup-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-email">Email</label>
+                        <input type="email" id="signup-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-phone">Phone Number</label>
+                        <input type="tel" id="signup-phone">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+                </form>
+                <p class="form-footer">Already have an account? <a href="#" id="show-login">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
